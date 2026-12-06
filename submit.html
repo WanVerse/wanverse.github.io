@@ -52,56 +52,13 @@ img,video,svg{max-width:100%}
 <h2 id="human" style="margin: 0; font-family: 'Noto Serif SC', serif; font-size: 20px">只收人的原创</h2>
 <p style="margin: 0; font-size: 16px; line-height: 1.8">在 AI 时代，我们更珍惜人亲手写下、画下的东西。判断的标准很简单：想法是不是你自己的，表达方式是不是你自己的。用 AI 查资料、检查错别字都没关系；但不接受由 AI 生成或代写的文字，也不接受 AI 绘制的图画。</p>
 </section>
-<form name="submission" id="submission-form" style="display: flex; flex-direction: column; gap: 22px">
-<input type="hidden" name="form-name" value="submission">
-<p style="display:none"><label>请勿填写：<input name="bot-field"></label></p>
-<fieldset style="border: 0; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 10px">
-<legend style="font-size: 15px; font-weight: 700; padding: 0; margin-bottom: 10px">作品类型</legend>
-<div style="display: flex; gap: 20px; font-size: 16px">
-<label style="display: flex; gap: 8px; align-items: center"><input type="radio" name="作品类型" value="文字" checked style="width: 18px; height: 18px"> 文字</label>
-<label style="display: flex; gap: 8px; align-items: center"><input type="radio" name="作品类型" value="图画" style="width: 18px; height: 18px"> 图画</label>
-</div>
-</fieldset>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">投给哪个栏目
-<select name="栏目" style="min-height: 44px; padding: 0 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; font-weight: 400; background: #FFFFFF"><option>落笔集（任何想写下、画下的东西，不限形式和主题）</option><option>AI 与人（关于 AI 和人的文章或图文）</option><option>有声集（推荐播客话题，或报名做嘉宾）</option><option>本周一问</option><option>交给编辑决定</option></select>
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">标题
-<input type="text" name="标题" placeholder="给作品起个名字" style="min-height: 44px; padding: 0 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; font-weight: 400; background: #FFFFFF">
-</label>
-<div id="wv-text" style="display: flex; flex-direction: column; gap: 22px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">体裁
-<select name="体裁" style="min-height: 44px; padding: 0 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; font-weight: 400; background: #FFFFFF"><option>随想</option><option>日记</option><option>信</option><option>诗</option><option>故事</option><option>关于 AI 的想法</option><option>其他</option></select>
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">正文
-<textarea name="正文" rows="9" placeholder="写下你的文字（建议 3000 字以内）" style="padding: 12px 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; line-height: 1.7; font-weight: 400; resize: vertical"></textarea>
-</label>
-</div>
-<div id="wv-draw" style="display: none; flex-direction: column; gap: 22px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">上传图画
-<input type="file" name="图画" accept="image/*" style="padding: 24px; border: 1px dashed #A3A3A3; font-size: 15px; font-weight: 400; background: #F3F1EC">
-<span style="font-size: 13px; font-weight: 400; color: #5F5F5F">支持 JPG、PNG，单张不超过 8 MB。图片较大也可以直接发邮件到 wanverse@163.com</span>
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">画背后的故事（选填）
-<textarea name="画的故事" rows="4" placeholder="说说这幅画想表达什么" style="padding: 12px 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; line-height: 1.7; font-weight: 400; resize: vertical"></textarea>
-</label>
-</div>
-<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px">
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">希望的署名
-<input type="text" name="署名" placeholder="真名或笔名" style="min-height: 44px; padding: 0 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; font-weight: 400; background: #FFFFFF">
-</label>
-<label style="display: flex; flex-direction: column; gap: 8px; font-size: 15px; font-weight: 700">联系方式
-<input type="text" name="联系方式" required placeholder="邮箱或微信号，二选一" style="min-height: 44px; padding: 0 14px; border: 1px solid #C9CBC6; border-radius: 0; font-size: 16px; font-weight: 400; background: #FFFFFF">
-</label>
-</div>
-<p style="margin: -10px 0 0; font-size: 13px; color: #5F5F5F">联系方式只用于确认刊发，不会公开，也不会用于其他用途。</p>
-<div style="background: #F3F1EC; padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; font-size: 15px; line-height: 1.7">
-<strong>投稿须知</strong>
-<span>提交不等于授权公开。决定刊出前，我们会联系你确认署名和使用范围（例如是否同步到公众号），你可以随时撤回。</span>
-<label style="display: flex; gap: 10px; align-items: flex-start; font-weight: 500"><input type="checkbox" name="原创确认" value="已确认" required style="width: 20px; height: 20px; margin-top: 3px">我确认作品的想法和表达都出自我本人，没有使用 AI 生成或代写，并已阅读以上须知</label>
-</div>
-<button type="submit" style="align-self: flex-start; min-height: 48px; padding: 0 32px; border: 0; background: #C7362B; color: #FFFFFF; font-size: 16px; font-weight: 700; cursor: pointer">生成投稿邮件</button>
-<p style="margin: 0; font-size: 14px; color: #5F5F5F">点击后会打开你的邮件应用，请检查内容后发送。图画需在邮件中手动添加附件。也可以直接发邮件投稿：<a href="mailto:wanverse@163.com">wanverse@163.com</a></p>
-</form>
+<section aria-label="在线投稿" style="display:flex;flex-direction:column;gap:16px">
+<p style="margin:0;font-size:16px;line-height:1.8">填写后可直接提交，无需发送邮件。投稿记录仅供万象落笔后台管理，填写者看不到其他人的投稿；联系方式不随作品公开。</p>
+<p style="margin:0;font-size:14px;line-height:1.8;color:#5F5F5F">投稿暂不支付稿酬。提交前须阅读并主动勾选表单中的原创与多平台发布授权；提交不保证刊登。</p>
+<a href="https://jjpdgsct5cc8.jp.larksuite.com/share/base/form/shrjp7eOvxE1PYJtOieIbMl71pc" target="_blank" rel="noopener noreferrer" style="align-self:flex-start;display:inline-flex;align-items:center;min-height:48px;padding:0 28px;background:#C7362B;color:#FFFFFF;text-decoration:none;font-weight:700">打开投稿表单</a>
+<iframe src="https://jjpdgsct5cc8.jp.larksuite.com/share/base/form/shrjp7eOvxE1PYJtOieIbMl71pc" title="写下你的故事｜万象落笔投稿表单" style="width:100%;height:1900px;border:1px solid #E4E1DC;background:#fff" loading="lazy"></iframe>
+<p style="margin:0;font-size:14px;line-height:1.8;color:#5F5F5F">如表单未显示，或手机上传附件不方便，请点击上方“打开投稿表单”。也可直接发邮件到 <a href="mailto:wanverse@163.com">wanverse@163.com</a>。</p>
+</section>
 </main>
 <section aria-label="关注公众号" style="background: #F3F1EC; border-top: 3px solid #C7362B; font-family: 'Noto Sans SC', sans-serif">
 <div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center">
@@ -118,19 +75,6 @@ img,video,svg{max-width:100%}
 </section>
 
 </div>
-<script>
-document.querySelectorAll('input[name="作品类型"]').forEach(function(r){r.addEventListener('change',function(){
-  var draw=document.querySelector('input[name="作品类型"]:checked').value==='图画';
-  document.getElementById('wv-text').style.display=draw?'none':'flex';
-  document.getElementById('wv-draw').style.display=draw?'flex':'none';
-});});
-document.getElementById('submission-form').addEventListener('submit',function(event){
- event.preventDefault();
- var data=new FormData(this), lines=[];
- ['作品类型','栏目','标题','体裁','正文','画的故事','署名','联系方式','原创确认'].forEach(function(key){var value=data.get(key);if(value)lines.push(key+'：'+value);});
- if(data.get('作品类型')==='图画')lines.push('请在发送前手动添加图画附件。');
- window.location.href='mailto:wanverse@163.com?subject='+encodeURIComponent('万象落笔投稿：'+(data.get('标题')||'未命名作品'))+'&body='+encodeURIComponent(lines.join('\n\n'));
-});
-</script>
+
 </body>
 </html>
