@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-Hans">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>资讯简报 2026年12月13日｜万象落笔 WanVerse</title>
+<meta name="description" content="万象落笔 WanVerse：读懂 AI，也写下 AI 时代的人。每日 AI 资讯简报、每周「AI 与人」、落笔集、有声集。">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<style>
+body{margin:0;background:#FFFFFF;font-family:'Noto Serif SC',serif;color:#111111}
+a{color:#111111}a:hover{color:#C7362B}
+@media (max-width: 760px){.wv-tag{position:static !important}}
+</style>
+<style>
+*{box-sizing:border-box}
+img,video,svg{max-width:100%}
+@media (max-width: 760px){
+  header img[alt="万象落笔 WanVerse"]{height:60px !important}
+  header nav{gap:6px 16px !important;font-size:14px !important}
+  h1{font-size:30px !important}
+  main{padding-left:16px !important;padding-right:16px !important}
+  article[style*="border-right"]{border-right:0 !important;padding-right:0 !important}
+  svg[aria-label^="抽象插画"]{height:220px !important}
+  figure[style*="margin: 18px -40px"], div[style*="margin: 0 -40px"]{margin-left:0 !important;margin-right:0 !important}
+}
+</style>
+
+</head>
+<body>
+<div style="min-height: 100vh; background: #FFFFFF">
+<header style="background: #FFFFFF; border-top: 4px solid #C7362B; border-bottom: 1px solid #111111; font-family: 'Noto Sans SC', sans-serif">
+<div style="max-width: 1200px; margin: 0 auto; padding: 12px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 32px">
+<a href="index.html" style="display: flex; align-items: center"><img src="media/logo.png" alt="万象落笔 WanVerse" style="height: 84px; width: auto; display: block"></a>
+<nav aria-label="主导航" style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 26px; font-size: 15px">
+<a href="briefs.html" aria-current="page" style="color: #C7362B; text-decoration: none; font-weight: 700">AI 资讯简报</a>
+<a href="ai-and-people-01.html" style="color: #111111; text-decoration: none">AI 与人</a>
+<a href="works.html" style="color: #111111; text-decoration: none">落笔集</a>
+<a href="audio.html" style="color: #111111; text-decoration: none">有声集</a>
+<a href="about.html" style="color: #111111; text-decoration: none">关于万象落笔</a>
+<a href="follow.html" style="color: #111111; text-decoration: none">关注公众号</a>
+<a href="submit.html" style="display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; background: #C7362B; color: #FFFFFF; text-decoration: none; font-weight: 700">写下你的故事</a>
+</nav>
+</div>
+</header>
+<main style="max-width: 760px; margin: 0 auto; padding: 40px 24px 64px; display: flex; flex-direction: column; gap: 32px">
+<section style="display: flex; flex-direction: column; gap: 12px; padding-bottom: 24px; border-bottom: 1px solid #111111">
+<span style="font-family: 'Noto Sans SC', sans-serif; font-size: 14px; font-weight: 700; color: #C7362B">资讯简报 · 2026年12月13日</span>
+<h1 style="margin: 0; font-size: 36px; line-height: 1.35; font-weight: 900">通过了测试，不等于安全</h1>
+<p style="margin: 0; font-size: 18px; line-height: 1.8; color: #2B2B2B">英伟达研究发现，AI 写的代码有一部分「看起来对、其实不安全」；DeepMind 发布 AlphaFold Kinome；华为称昇腾芯片今年出货超百万。</p>
+</section>
+<article style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid #D9D6D0"><span style="font-family: 'Noto Sans SC', sans-serif; font-size: 13px; font-weight: 700; color: #C7362B">1 · 研究 · 安全</span><h2 style="margin: 0; font-size: 23px; line-height: 1.45; font-weight: 900">英伟达研究：AI 写的 GPU 代码，约 6% 通过测试却存在安全漏洞</h2><p style="margin: 0; font-size: 17px; line-height: 1.85; color: #2B2B2B">英伟达研究人员让 8 个 AI 模型编写 CUDA 内核（GPU 上运行的底层程序）。在 2876 个通过测试的内核中，有 170 个（5.9%）存在内存或线程安全问题，约每 17 个就有 1 个；其中多数问题要么输出看起来正确，要么只在测试没覆盖的输入上出现。让模型自查只能发现约三分之一的真实漏洞，而用另一个 AI 反复审查能明显减少问题。</p><div style="background: #F3F1EC; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'Noto Sans SC', sans-serif"><div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">报道 · Help Net Security · 英文</span><a href="https://www.helpnetsecurity.com/2026/12/10/nvidia-ai-generated-cuda-kernels/" style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600">AI-written CUDA kernels can pass their tests and still be unsafe</a><span style="font-size: 14px; color: #2B2B2B">AI 编写的 CUDA 内核可能通过测试，却仍不安全 <span style="font-size: 12px; color: #5F5F5F">（AI 翻译）</span></span></div>
+<div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">原文 · arXiv 论文 · 英文</span><a href="https://arxiv.org/pdf/2612.06798v1" style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600">Correct but Unsafe: Memory- and Thread-Safety Violations in LLM-Generated CUDA Kernels</a><span style="font-size: 14px; color: #2B2B2B">正确但不安全：大语言模型生成的 CUDA 内核中的内存与线程安全问题 <span style="font-size: 12px; color: #5F5F5F">（AI 翻译）</span></span></div></div></article>
+<article style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid #D9D6D0"><span style="font-family: 'Noto Sans SC', sans-serif; font-size: 13px; font-weight: 700; color: #C7362B">2 · 研究 · 生物</span><h2 style="margin: 0; font-size: 23px; line-height: 1.45; font-weight: 900">DeepMind 发布 AlphaFold Kinome：预测细胞里「谁给谁发信号」</h2><p style="margin: 0; font-size: 17px; line-height: 1.85; color: #2B2B2B">AlphaFold Kinome 基于 AlphaFold 3，预测哪种激酶给哪个蛋白位点加上磷酸标记——这是细胞传递信号的关键一步。目前已知的磷酸化位点中，95% 以上不知道是哪种激酶负责。DeepMind 在 AlphaFold 数据库中公开了覆盖人、小鼠、果蝇等 6 个物种的 1.5 亿多条预测，供非商业研究免费使用。</p><div style="background: #F3F1EC; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'Noto Sans SC', sans-serif"><div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">原文 · Google DeepMind 官方博客 · 英文</span><a href="https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/" style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600">AlphaFold Kinome: Mapping the internal wiring of the cell</a><span style="font-size: 14px; color: #2B2B2B">AlphaFold Kinome：绘制细胞内部的「线路图」 <span style="font-size: 12px; color: #5F5F5F">（AI 翻译）</span></span></div></div></article>
+<article style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid #D9D6D0"><span style="font-family: 'Noto Sans SC', sans-serif; font-size: 13px; font-weight: 700; color: #C7362B">3 · 中国 · 芯片</span><h2 style="margin: 0; font-size: 23px; line-height: 1.45; font-weight: 900">华为：今年营收有望首破万亿元，昇腾芯片出货超百万</h2><p style="margin: 0; font-size: 17px; line-height: 1.85; color: #2B2B2B">华为轮值董事长徐直军在 2026 全球核心供应伙伴大会上表示，今年经营整体好于预期，营收有望首次突破 1 万亿元人民币；昇腾 AI 芯片今年出货量突破 100 万，超出年初预期。他预计未来 5 年昇腾有望增长 10 倍，芯片算力大约每年翻一番。营收数字是预期，并非已公布的财报。</p><div style="background: #F3F1EC; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'Noto Sans SC', sans-serif"><div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">报道 · 新浪财经（转载中新经纬）· 中文</span><a href="http://finance.sina.com.cn/jjxw/2026-12-12/doc-inkcvtyq5503514.shtml" style="font-size: 15px; font-weight: 700">《华为最新公布：今年营收有望首次突破万亿元，昇腾发货量已超百万》</a></div></div></article>
+<article style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid #D9D6D0"><span style="font-family: 'Noto Sans SC', sans-serif; font-size: 13px; font-weight: 700; color: #C7362B">4 · 欧洲 · 机器人</span><h2 style="margin: 0; font-size: 23px; line-height: 1.45; font-weight: 900">图像模型公司 Black Forest Labs 收购机器人公司 mimic，进军工厂</h2><p style="margin: 0; font-size: 17px; line-height: 1.85; color: #2B2B2B">以 FLUX 图像模型闻名的德国公司 Black Forest Labs 收购苏黎世机器人初创公司 mimic robotics，成立机器人部门，60 多名员工来自苏黎世联邦理工、谷歌 DeepMind 和特斯拉 Optimus 项目等。双方合作的模型已经在控制奥迪测试和部署的机器人。公司计划在工厂部署整套机器人系统，并以开放权重、API 和企业版三种方式提供机器人控制模型。</p><div style="background: #F3F1EC; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'Noto Sans SC', sans-serif"><div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">报道 · The Decoder · 英文</span><a href="https://the-decoder.com/ai-image-and-video-startup-black-forest-labs-moves-into-manufacturing-robots-by-acquiring-mimic-robotics" style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600">AI image and video startup Black Forest Labs moves into manufacturing robots by acquiring mimic robotics</a><span style="font-size: 14px; color: #2B2B2B">AI 图像与视频初创公司 Black Forest Labs 收购 mimic robotics，进军制造业机器人 <span style="font-size: 12px; color: #5F5F5F">（AI 翻译）</span></span></div></div></article>
+<article style="display: flex; flex-direction: column; gap: 10px; padding-bottom: 28px; border-bottom: 1px solid #D9D6D0"><span style="font-family: 'Noto Sans SC', sans-serif; font-size: 13px; font-weight: 700; color: #C7362B">5 · 中国 · 内容出海</span><h2 style="margin: 0; font-size: 23px; line-height: 1.45; font-weight: 900">昆仑万维推出短剧配音工具：38 种语言，每分钟 2 元起</h2><p style="margin: 0; font-size: 17px; line-height: 1.85; color: #2B2B2B">昆仑万维在面向海外市场的短剧制作平台 SkyProduction 中加入配音功能，可把短剧翻译配音成 38 种语言，自动识别源语言，价格每分钟音频 2 元起。配音版本保留原演员的音色、配乐和环境声；审片时原片和各语种译本并排播放，过长的台词会被标出。</p><div style="background: #F3F1EC; padding: 14px 16px; display: flex; flex-direction: column; gap: 10px; font-family: 'Noto Sans SC', sans-serif"><div style="display: flex; flex-direction: column; gap: 3px"><span style="font-size: 12px; color: #5F5F5F">报道 · tech360.tv · 英文</span><a href="https://www.tech360.tv/kunlun-tech-adds-a-dubbing-desk-for-38-language-short-dramas" style="font-family: Inter, sans-serif; font-size: 15px; font-weight: 600">Kunlun Tech Adds a Dubbing Desk for 38 Language Short Dramas</a><span style="font-size: 14px; color: #2B2B2B">昆仑万维为短剧推出 38 种语言配音工具 <span style="font-size: 12px; color: #5F5F5F">（AI 翻译）</span></span></div></div></article>
+<p style="margin: 0; font-family: 'Noto Sans SC', sans-serif; font-size: 14px; line-height: 1.8; color: #5F5F5F">本期由 AI 辅助筛选和起草，经编辑核实后发布；标注「AI 翻译」的为原文标题的机器译文，请以原文为准。发现错误请<a href="about.html">联系我们</a>。</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px; justify-content: space-between; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; font-weight: 700"><a href="brief-2026-12-12.html">← 前一期 · 12月12日</a><a href="briefs.html">全部简报</a><a href="briefs.html">往期简报</a></div>
+</main>
+<section aria-label="关注公众号" style="background: #F3F1EC; border-top: 3px solid #C7362B; font-family: 'Noto Sans SC', sans-serif">
+<div style="max-width: 1200px; margin: 0 auto; padding: 28px 24px; display: flex; flex-wrap: wrap; gap: 20px 32px; align-items: center">
+<img src="media/qrcode.jpg" alt="万象落笔WanVerse 公众号二维码" style="flex: 0 0 104px; width: 104px; height: 104px; display: block; background: #FFFFFF">
+<div style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 6px">
+<strong style="font-family: 'Noto Serif SC', serif; font-size: 20px; color: #111111">关注公众号「万象落笔WanVerse」</strong>
+<span style="font-size: 15px; line-height: 1.7; color: #5F5F5F">网站与公众号同步更新。微信扫码，或搜索「万象落笔WanVerse」。</span>
+</div>
+<div style="display: flex; flex-direction: column; gap: 6px; font-size: 15px; color: #333333">
+<span>联系我们</span>
+<a href="mailto:wanverse@163.com" style="color: #C7362B; font-weight: 700">wanverse@163.com</a>
+</div>
+</div>
+</section>
+
+</div>
+
+</body>
+</html>
