@@ -25,7 +25,11 @@ img,video,svg{max-width:100%}
 }
 </style>
 
-</head>
+<style>
+#chapters button{background:white;border:0;border-top:1px solid #dedcd5;display:flex;gap:18px;width:100%;padding:14px 8px;text-align:left;cursor:pointer;color:#222;font-size:16px;line-height:1.65}
+#chapters time{color:#7C4E0C;font:600 15px/1.8 monospace}
+#chapters button:hover,#chapters button[aria-current=true]{background:#f3f1ec;color:#a12b20}
+</style></head>
 <body>
 <div style="min-height: 100vh; background: #FFFFFF">
 <header style="background: #FFFFFF; border-top: 4px solid #C7362B; border-bottom: 1px solid #111111; font-family: 'Noto Sans SC', sans-serif">
@@ -48,12 +52,47 @@ img,video,svg{max-width:100%}
 <h1 style="margin: 0; font-size: 40px; line-height: 1.3; font-weight: 900">坐下来，一起聊聊。</h1>
 <p style="margin: 0; font-size: 17px; line-height: 1.8; color: #333333">聊 AI，聊 AI 时代的工作和生活，也聊那些让我们停下来想一想的小事。每一期都是真人之间的交流，不用 AI 合成语音。</p>
 </section>
-<section aria-labelledby="soon" style="border: 1px dashed #C9CBC6; border-top: 3px solid #A86A12; padding: 48px 28px; display: flex; flex-direction: column; align-items: center; gap: 14px; text-align: center">
-<svg aria-hidden="true" width="120" height="48" viewBox="0 0 120 48"><g fill="#A86A12"><rect x="4" y="20" width="6" height="8" rx="3"/><rect x="16" y="14" width="6" height="20" rx="3"/><rect x="28" y="6" width="6" height="36" rx="3"/><rect x="40" y="16" width="6" height="16" rx="3"/><rect x="52" y="10" width="6" height="28" rx="3"/><rect x="64" y="18" width="6" height="12" rx="3" opacity="0.6"/><rect x="76" y="21" width="6" height="6" rx="3" opacity="0.4"/><rect x="88" y="22" width="6" height="4" rx="2" opacity="0.3"/><rect x="100" y="23" width="6" height="2" rx="1" opacity="0.2"/></g></svg>
-<span style="font-family: 'Noto Sans SC', sans-serif; font-size: 14px; font-weight: 700; color: #7C4E0C">即将上线</span>
-<h2 id="soon" style="margin: 0; font-size: 30px; line-height: 1.4; font-weight: 900">第一期正在准备中，敬请期待。</h2>
-<p style="margin: 0; max-width: 560px; font-size: 17px; line-height: 1.9; color: #333333">我们正在寻找愿意坐下来聊一聊的人。上线后，你可以在这里收听每一期节目。</p>
-</section>
+<article id="ep01">
+<div style="color:#7C4E0C;font:600 15px sans-serif">有声集 001　 /　36 分 04 秒</div>
+<h2 style="font-size:clamp(24px,4vw,36px);margin:12px 0">AI 时代，谈学习、读博与择业</h2>
+<p style="line-height:1.9">晓羽 · 人文社科博士　 ×　 东哥 · 网络安全博士</p>
+<video id="episode" aria-label="有声集第一期横版视频，含中文字幕" controls playsinline preload="none" poster="ep01.jpg" style="width:100%;aspect-ratio:16/9;background:#102931;display:block"></video>
+<div id="notice" role="status"></div>
+<p style="line-height:1.95;font-size:17px">在加拿大读完博士，东哥为什么选择去新加坡工作？每天用 AI 排查安全漏洞，他又怎么判断哪些是误报？聊到最后，晓羽请老朋友回到十八岁，把选专业和读博这两件事重新选一遍。</p>
+<h3>章节导航</h3>
+<div id="chapters"><button type="button" data-t="0"><time>00:00</time><span>开场｜东哥每天都用 AI，他担心被取代吗？</span></button>
+<button type="button" data-t="38"><time>00:38</time><span>加拿大读博｜为什么去加拿大？拿到全奖还要考虑什么？</span></button>
+<button type="button" data-t="340"><time>05:40</time><span>学术界还是业界｜博士毕业，为什么没去高校？</span></button>
+<button type="button" data-t="560"><time>09:20</time><span>博士求职｜博士课题对在新加坡找工作有多大帮助？</span></button>
+<button type="button" data-t="790"><time>13:10</time><span>AI 与网络安全｜AI 报出一堆漏洞，谁来判断真假？</span></button>
+<button type="button" data-t="1079"><time>17:59</time><span>读博的价值｜有了 AI，博士训练还能给人什么？</span></button>
+<button type="button" data-t="1442"><time>24:02</time><span>读博像赌博？选课题时，谁能看清四年后的就业市场？</span></button>
+<button type="button" data-t="1536"><time>25:36</time><span>失业焦虑｜担心被 AI 取代，能做些什么？</span></button>
+<button type="button" data-t="1768"><time>29:28</time><span>重回十八岁｜还选计算机吗？还会读博吗？</span></button>
+<button type="button" data-t="1881"><time>31:21</time><span>AI 时代的学习｜有了随时答疑的老师，谁来定学习目标？</span></button>
+<button type="button" data-t="1957"><time>32:37</time><span>最想做的事｜如果不用考虑收入和履历，你会怎么过一天？</span></button></div>
+</article>
+<script src="hls.light.min.js"></script>
+<script>
+const v=document.querySelector('#episode'),notice=document.querySelector('#notice'),items=[...document.querySelectorAll('#chapters button')];
+const fail=()=>notice.textContent='视频暂时无法加载，请刷新页面重试。';
+if(v.canPlayType('application/vnd.apple.mpegurl'))v.src='ep01.m3u8';
+else if(window.Hls && Hls.isSupported()){
+ const h=new Hls({autoStartLoad:true,maxBufferLength:15});h.attachMedia(v);h.loadSource('ep01.m3u8');
+ h.on(Hls.Events.ERROR,(_,e)=>{if(e.fatal)fail()});
+}else fail();
+v.addEventListener('error',fail);
+let target=0;
+items.forEach(btn=>btn.onclick=()=>{
+ target=Number(btn.dataset.t);
+ const seek=()=>v.currentTime=target;
+ if(v.readyState)seek();else v.addEventListener('loadedmetadata',seek,{once:true});
+ v.play().catch(()=>{notice.textContent='请点播放键继续观看。'});
+ v.scrollIntoView({block:'center'});
+});
+v.addEventListener('playing',()=>notice.textContent='');
+v.addEventListener('timeupdate',()=>items.forEach((b,i)=>b.setAttribute('aria-current',String(v.currentTime>=+b.dataset.t&&(!items[i+1]||v.currentTime<+items[i+1].dataset.t)))));
+</script>
 <section style="background: #F3F1EC; border-top: 3px solid #A86A12; padding: 28px; display: flex; flex-wrap: wrap; gap: 16px 32px; align-items: center; justify-content: space-between">
 <p style="margin: 0; flex: 1 1 420px; font-size: 18px; line-height: 1.8">有想聊的话题，或者想来做一期嘉宾？写信告诉我们：<a href="mailto:wanverse@163.com" style="color: #C7362B">wanverse@163.com</a></p>
 <a href="submit.html" style="display: inline-flex; align-items: center; min-height: 46px; padding: 0 22px; background: #C7362B; color: #FFFFFF; text-decoration: none; font-family: 'Noto Sans SC', sans-serif; font-size: 15px; font-weight: 700">推荐话题 / 报名嘉宾</a>
