@@ -29,7 +29,24 @@ img,video,svg{max-width:100%}
 #chapters button{background:white;border:0;border-top:1px solid #dedcd5;display:flex;gap:18px;width:100%;padding:14px 8px;text-align:left;cursor:pointer;color:#222;font-size:16px;line-height:1.65}
 #chapters time{color:#7C4E0C;font:600 15px/1.8 monospace}
 #chapters button:hover,#chapters button[aria-current=true]{background:#f3f1ec;color:#a12b20}
-</style></head>
+</style><style>
+.elsewhere{border-top:2px solid #a86a12;background:#f8f6f1;margin:18px 0 22px;padding:20px 24px;color:#25231f}
+.elsewhere h3{margin:0 0 14px;font-size:20px}
+.channels{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.channels a,.findus a,.findus summary{font-family:system-ui,sans-serif;text-decoration:none;color:#76480c;cursor:pointer;font-weight:600}
+.channels a{display:flex;flex-direction:column;padding:11px 14px;border:1px solid #ded6c9;background:white;gap:4px}
+.channels small{font-size:14px;font-weight:400;color:#59554e}
+.channels a:hover,.channels a:focus-visible{border-color:#a86a12}
+.elsewhere a:hover,.findus summary:hover{color:#b1372d;text-decoration:underline}
+.findus{margin:14px 0 0;font:15px/1.8 system-ui,sans-serif;color:#47443f}
+.findus p{margin:3px 0}
+.findus summary{padding:5px 0}
+.codes{display:flex;gap:20px;flex-wrap:wrap;margin:8px 0}
+.codes a{text-align:center;font-size:14px}
+.codes img{display:block;width:148px;height:148px}
+@media(max-width:690px){.channels{grid-template-columns:repeat(2,minmax(0,1fr))}.elsewhere{padding:16px 12px}.channels a{padding:10px}.codes{gap:8px}.codes img{width:min(32vw,148px);height:auto}}
+</style>
+</head>
 <body>
 <div style="min-height: 100vh; background: #FFFFFF">
 <header style="background: #FFFFFF; border-top: 4px solid #C7362B; border-bottom: 1px solid #111111; font-family: 'Noto Sans SC', sans-serif">
@@ -59,6 +76,13 @@ img,video,svg{max-width:100%}
 <video id="episode" aria-label="有声集第一期横版视频，含中文字幕" controls playsinline preload="none" poster="ep01.jpg" style="width:100%;aspect-ratio:16/9;background:#102931;display:block"></video>
 <div id="notice" role="status"></div>
 <p style="line-height:1.95;font-size:17px">在加拿大读完博士，东哥为什么选择去新加坡工作？每天用 AI 排查安全漏洞，他又怎么判断哪些是误报？聊到最后，晓羽请老朋友回到十八岁，把选专业和读博这两件事重新选一遍。</p>
+<section class="elsewhere" aria-labelledby="platforms"><h3 id="platforms">在其他平台收听或观看本期</h3>
+<div class="channels">
+<a href="https://www.xiaoyuzhoufm.com/episode/6b3041ae9f0fd4d03801e6c5" target="_blank" rel="noopener noreferrer">小宇宙 ↗<small>收听本期</small></a>
+<a href="https://www.bilibili.com/video/BV1k623zqECw/" target="_blank" rel="noopener noreferrer">哔哩哔哩 ↗<small>观看完整版</small></a>
+<a href="https://www.youtube.com/watch?v=_1WPlQwTlug" target="_blank" rel="noopener noreferrer">YouTube ↗<small>观看完整版</small></a>
+<a href="https://www.douyin.com/video/7723760589448695091" target="_blank" rel="noopener noreferrer">抖音 ↗<small>观看完整版</small></a>
+</div><div class="findus"><p><a href="https://www.xiaohongshu.com/user/profile/5b10dd5ee8ac2b0d8367d600" target="_blank" rel="noopener noreferrer">小红书主页 ↗</a>　小红书号 182753835</p><p><strong>微信视频号</strong>　打开微信，在「视频号」搜索「万象落笔 WanVerse」。</p><details><summary>扫码收听本期或关注小红书</summary><div class="codes"><a href="https://www.xiaoyuzhoufm.com/episode/6b3041ae9f0fd4d03801e6c5" target="_blank" rel="noopener noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAAAmJLR0QAAd2KE6QAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAABb3JOVAHPoneaAAABuklEQVR42u3bMbKCQAyA4TAWlhyBo3g0PJpH8QiWFgxxkt3AovgEH9r4p3B29IMqsyFhFV0Tgv5ZfZExDvbVqdKriN3mLL6KqNHoxbrNGXaRQy+1adWTwUbTh0eHRq/RnWVYZTr/cpWDyj7lYKOegC0a/RXdp1XeB1XR6P9rjUQ8DdUVjf6CLmux5LRN8apyo9FPdNE35Ce8srre9w1o9Nb6LvzivU0/ZEjWIdDoZTpysIpV7IN+iSdiJ40ed2j0Ol2r2qbmUe5sSVug0Z/UtjgOJXQylfPwjB1qMRr9Uj9A7aO6ejTqd8t9Axq9vfbeNX/4RESqmIjEJTvbEQWNXqFlZ7ovclDi3ejcEx4avblOs16PKj3hWcZG73pOq6Fyo9GLtMbAd8zBmLO5nq2uaPSG2jK27ePkUUzg9ilZcy1utdwH0eg/9ST6NBvxHJR4ST9OfdHoZXr+vZRIcZZo2jeg0Zvr4v18TtuZjB37BjR6iS7Ps0VLqkVqPtZiNPpzOr9J9b4hJ2tcVKPR72op/9ni0S0614tGv6/HWlw2sOVRtub5CUw0ek6PMfl3VY7z8Csa/Rm9JtC/qm/CHrkyT+yadgAAAABJRU5ErkJggg==" width="360" height="360" alt="小宇宙 · 第一期二维码">小宇宙 · 第一期</a><a href="https://www.xiaohongshu.com/user/profile/5b10dd5ee8ac2b0d8367d600" target="_blank" rel="noopener noreferrer"><img src="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAAABGdBTUEAALGPC/xhBQAAACBjSFJNAAB6JgAAgIQAAPoAAACA6AAAdTAAAOpgAAA6mAAAF3CculE8AAAAAmJLR0QAAd2KE6QAAAAJcEhZcwAADsQAAA7EAZUrDhsAAAABb3JOVAHPoneaAAACBklEQVR42u2aPY6EMAyFjbaYMkfgKDkaHI2jcARKCkRWseM4mZ+Vptz4uZowH1SW/fxiSt8EgXZLH6TxSCndNN/1wLHV/wPoseipPF4ficJNswL8nSltP5okoJ3TO2fRWhLpJvrhQ6U3SSnQ49I5Peab4pXPOVV20KDfZJUVF8pahIsL6HFp6yTEr0Z5cLAQ/aPvgPZEN8qUFQfXk+XM/3A9+ahjQXuiuxBJkoR+DdAj0YcmyUqM7pO9mmVqvCietHBxAe2anq/iaZR6Uj2O/hBAD0dXD8tci9xWknYStbpA+6VzXEWMZqB6HExTPmhxAe2YPviBGZ/mcQSedHOcxN8BPRY9pV3HU4tVZpA6rayNIwLaI52v0C51QQPrkZiKW17qyca0VB/Q49DSSU5akrSRZnblexJxu/q+A9opLbNr/l1m17M2IakvXVaBHoE+tGRkwHYtqvwwUzOA9kxPZSYpWSVrOJ3/HTtlCtorvT9nFStVm123h82uoIeiJRXaXQvJk2Ymsa090C7pNpgWPVJdUFvwBD0W3d2hS0QxtKjf2nvZ6Abtim52cnSCueqrmlWL9R3QXmnb7gx3AVJRpjXlGmUKekCansZVqgMLaNA9rTfuRa9IR0rv6gno/07XTsJ5IXfopPUkfuw7oF3RnTKdyqJeuSeZdf97fatjQfuhvwnQXulf77oGI2cNQA4AAAAASUVORK5CYII=" width="360" height="360" alt="小红书 · 主页二维码">小红书 · 主页</a></div></details></div></section>
 <h3>章节导航</h3>
 <div id="chapters"><button type="button" data-t="0"><time>00:00</time><span>开场｜东哥每天都用 AI，他担心被取代吗？</span></button>
 <button type="button" data-t="38"><time>00:38</time><span>加拿大读博｜为什么去加拿大？拿到全奖还要考虑什么？</span></button>
